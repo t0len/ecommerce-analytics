@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.26
+psycopg2-binary>=2.9
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+faker>=24.0
+jupyter>=1.0
+notebook>=7.0
+ipykernel>=6.0
